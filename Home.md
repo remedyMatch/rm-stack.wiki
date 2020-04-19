@@ -18,24 +18,28 @@ Hier sollte das gesamtes RemedyMatch Stack beschrieben werden...
 
 ### v2
 
-1. Erweiterung des Angebot REST APIs um Filter Queries
+1. Umbau der Angebot/Bedarf Anfragestellung auf "schatten" Angebote / Bedarfe
+	* jede Angebot Anfrage ist eigentlich ein Bedarf. Es sollte möglich sein ein Bedarf als "Schattenbedarf" anzulegen (also ohne Inserat, falls gewünscht)
+	* jede Bedarf Anfrage ist eigentlich eine Angebot. Es sollte möglich sein eine Angebot als "Schattenangebot" anzulegen (also ohne Inserat, falls gewünscht)
+
+2. Erweiterung des Angebot REST APIs um Filter Queries
 	* Wie viele Angebote gibt es pro Kategorie
 	* Wie viele Angebote gibt es in Kategorie pro Artikel 
 	* Wie viele Angebote gibt es in Artikel pro Variante
 	* Suche API um Query-Parameters Kategorie, Artikel, Variante erweitern
 
-2. Erweiterung des Bedarf REST APIs um Filter Queries
+3. Erweiterung des Bedarf REST APIs um Filter Queries
 	* Wie viele Bedarfe gibt es pro Kategorie
 	* Wie viele Bedarfe gibt es in Kategorie pro Artikel 
 	* Wie viele Bedarfe gibt es in Artikel pro Variante
 	* Suche API um Query-Parameters Kategorie, Artikel, Variante erweitern
 	
-3. Admin Bereich - Administration der Artikel
+4. Admin Bereich - Administration der Artikel
 	* Keycloak - Rollen-Konzept für RemedyMatch Fachliche Admins
 	* Erweiterung der Artikel APIs um Add/Update/Delete (bzw. Inaktiv setzen)
 	* Erweiterung der Artikel APIs um Anzahl Angebote/Bedarfe/Anfragen (zwecks Deaktivierung)
 
-4. Admin Bereich für RemedyMatch Freigeber Aufgaben
+5. Admin Bereich für RemedyMatch Freigeber Aufgaben
 	* Admin-Freigabe Aufgaben für zukunftige Prozesse
 
 ## Weitere Konzepte
