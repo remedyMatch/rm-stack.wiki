@@ -1,7 +1,57 @@
-Welcome to the rm-stack wiki!
+# Welcome to the RemedyMatch - Wiki!
 
 Hier sollte das gesamtes RemedyMatch Stack beschrieben werden...
 
-Hier die initiale Architektur:
+## Fachlicher Überblick
 
-[[images/architektur_2020_04_11.png]]
+## Technischer Überblick
+
+* **System - Überblick**
+
+[[images/architektur/architektur_2020_04_19.png]]
+
+* ** DB Tabellen **
+
+[[images/architektur/db_2020_04_19.png]]
+
+## Roadmap
+
+### v2
+
+1. Erweiterung des Angebot REST APIs um Filter Queries
+	* Wie viele Angebote gibt es pro Kategorie
+	* Wie viele Angebote gibt es in Kategorie pro Artikel 
+	* Wie viele Angebote gibt es in Artikel pro Variante
+	* Suche API um Query-Parameters Kategorie, Artikel, Variante erweitern
+
+2. Erweiterung des Bedarf REST APIs um Filter Queries
+	* Wie viele Bedarfe gibt es pro Kategorie
+	* Wie viele Bedarfe gibt es in Kategorie pro Artikel 
+	* Wie viele Bedarfe gibt es in Artikel pro Variante
+	* Suche API um Query-Parameters Kategorie, Artikel, Variante erweitern
+	
+3. Admin Bereich - Administration der Artikel
+	* Keycloak - Rollen-Konzept für RemedyMatch Fachliche Admins
+	* Erweiterung der Artikel APIs um Add/Update/Delete (bzw. Inaktiv setzen)
+	* Erweiterung der Artikel APIs um Anzahl Angebote/Bedarfe/Anfragen (zwecks Deaktivierung)
+
+4. Admin Bereich für RemedyMatch Freigeber Aufgaben
+	* Admin-Freigabe Aufgaben für zukunftige Prozesse
+
+## Weitere Konzepte
+
+Noch nicht richtig beschrieben, man sollte es noch nach Fachlichkeiten in separate MD Dateien trennen...
+
+### SpringBoot Projekte
+
+TODO
+
+### User Registrierung
+
+#### Idee für Registrierung
+
+[[images/registrierung/registrierung.png]]
+
+#### Übernahme der Daten aus Keycloak
+
+[[images/registrierung/user_uebernahme.png]]
